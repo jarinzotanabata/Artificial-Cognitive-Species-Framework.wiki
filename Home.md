@@ -1,2 +1,2 @@
-**Welcome to the Synthetic Species Framework wiki!**
+**Welcome to the Artificial Cognitive Species Framework wiki!**
 
